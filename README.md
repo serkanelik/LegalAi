@@ -9,3 +9,4 @@ cd web/legalai-frontend
 npm run dev
 # LegalAi
 # LegalAi
+# LegalAi
